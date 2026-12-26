@@ -14,7 +14,7 @@ repo_name = "SamuelALonso/Documentacion-Estudios"
 nav = [
   { "Get started" = "index.md" },
   { "Markdown in 5min" = "markdown.md" },
-  { "2ºDAM" = "2ºDAM.md" },
+  { "2ºDAM" = "Formación.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
