@@ -93,6 +93,10 @@ generator = false
 #icon = "fontawesome/brands/solid/square-linkedin"
 #link = "https://www.linkedin.com/in/samuel-alonso-gonzález-1611a7390/"
 
+[project.extra.analytics]
+provider = "google"
+property = "G-L9Q7PTY003"
+
 [project.markdown_extensions]
 abbr = {}
 admonition = {}
